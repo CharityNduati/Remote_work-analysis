@@ -1,0 +1,15 @@
+Check,Result
+"Raw files: 2020 = 1,507 x 73 and 2021 = 1,512 x 109",PASS
+"Survey-year filter: 2020 = 1,507 rows, 2021 = 1,512 rows",PASS
+2020 blank post-COVID answers: 136 in raw data = 136 after conversion,PASS
+Recount of 'prefer not to work remotely' in raw 2020 text equals the number of 0% after conversion,PASS
+Preference table counts add up to valid answers in both years,PASS
+Preference percentages add up to 100 (rounding allowed),PASS
+Productivity groups add up to 100 (rounding allowed),PASS
+H1 Mann-Whitney U matches a manual rank calculation,PASS
+H2a-2021 Spearman rho matches the pandas calculation,PASS
+Chi-square R2-2021: fewer than 20% of cells have expected counts below 5,PASS
+Chi-square H2b-2021: no cell has an expected count below 5,PASS
+2021 barrier percentages add up to 100 for every barrier,PASS
+No respondent has more than 24 hours in a day after cleaning,PASS
+Response ID is unique within each year and never used in a test,PASS

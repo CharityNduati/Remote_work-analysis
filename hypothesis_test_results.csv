@@ -1,0 +1,35 @@
+ID,Question,Test,n,Statistic,p-value,Effect size,Effect value,Effect strength,Significant at 5%,Significant after Bonferroni
+H1,Post-COVID preferred remote time: 2020 vs 2021,Mann-Whitney U,2883,1026201.0,0.6429060389263446,Rank-biserial r,-0.01,negligible,No,No
+H1b,Post-COVID preference group: 2020 vs 2021,Chi-square (df = 3),2883,7.207,0.065572702424662,Cramer's V,0.05,negligible,No,No
+H2a-2020,2020: remote time (last 3 months) vs self-reported productivity,Spearman correlation,1507,0.129,5.364919883845897e-07,Spearman rho,0.129,small,Yes,Yes
+H2b-2020,2020: remote band vs productivity group,Chi-square (df = 4),1507,28.512,9.822032133893723e-06,Cramer's V,0.097,negligible,Yes,Yes
+H2a-2021,2021: remote time (this year) vs self-reported productivity,Spearman correlation,1512,0.167,6.419432120343807e-11,Spearman rho,0.167,small,Yes,Yes
+H2b-2021,2021: remote band vs productivity group,Chi-square (df = 4),1512,41.046,2.6293252622493622e-08,Cramer's V,0.117,small,Yes,Yes
+H3-2020,2020: post-COVID preference across industries,Kruskal-Wallis (k = 17),1358,49.156,3.121898262119687e-05,Epsilon squared,0.036,small,Yes,Yes
+H3-2021,2021: post-COVID preference across industries,Kruskal-Wallis (k = 19),1512,80.205,7.888820464736564e-10,Epsilon squared,0.053,small,Yes,Yes
+H4-2020,"2020: post-COVID preference, Metro vs Regional",Mann-Whitney U,1371,154228.5,0.050906426551040336,Rank-biserial r,0.077,negligible,No,No
+H4-2021,"2021: post-COVID preference, Metro vs Regional",Mann-Whitney U,1512,197314.5,0.3096574968914414,Rank-biserial r,-0.035,negligible,No,No
+H5a-2020,2020: post-COVID preference across organisation sizes,Kruskal-Wallis (k = 5),1371,20.256,0.000444507915366483,Epsilon squared,0.015,small,Yes,Yes
+H5b-2020,2020: organisation size rank vs post-COVID preference,Spearman correlation,1371,0.01,0.7063115952361059,Spearman rho,0.01,negligible,No,No
+H5a-2021,2021: post-COVID preference across organisation sizes,Kruskal-Wallis (k = 5),1512,15.413,0.003917375779453178,Epsilon squared,0.01,small,Yes,No
+H5b-2021,2021: organisation size rank vs post-COVID preference,Spearman correlation,1512,0.05,0.054071544325916376,Spearman rho,0.05,negligible,No,No
+R1,2021: organisation encouraged remote work vs 'my employer's policy suits me',Spearman correlation,1512,0.458,2.5793808323860023e-79,Spearman rho,0.458,medium,Yes,Yes
+R2-2020,2020: organisation encouraged remote work vs could collaborate easily,Spearman correlation,1476,0.431,1.1906587580418048e-67,Spearman rho,0.431,medium,Yes,Yes
+R2-2021,2021: organisation encouraged remote work vs could collaborate easily,Chi-square (df = 16),1512,351.003,6.392903601986386e-65,Cramer's V,0.241,small,Yes,Yes
+R2s-2021,2021: organisation encouraged remote work vs could collaborate easily (rank),Spearman correlation,1512,0.321,1.7247114171269137e-37,Spearman rho,0.321,medium,Yes,Yes
+R3,2020: organisation encouraged remote work vs would recommend remote work,Spearman correlation,1476,0.416,7.948809972528024e-63,Spearman rho,0.416,medium,Yes,Yes
+R4-2020,2020: commute/prep hours on a workplace day vs post-COVID preference,Spearman correlation,1370,0.155,8.316008383963791e-09,Spearman rho,0.155,small,Yes,Yes
+R4-2021,2021: commute/prep hours on a workplace day vs post-COVID preference,Spearman correlation,1509,0.036,0.16687159539414712,Spearman rho,0.036,negligible,No,No
+R5,2021: 'I feel better on remote days' vs post-COVID preference,Spearman correlation,1512,0.381,1.855829007821149e-53,Spearman rho,0.381,medium,Yes,Yes
+R6a-2020,"2020: post-COVID preference, managers vs non-managers",Mann-Whitney U,1371,202615.0,8.809350793562323e-06,Rank-biserial r,-0.138,small,Yes,Yes
+R6b-2020,"2020: self-reported productivity, managers vs non-managers",Mann-Whitney U,1371,248948.5,0.051660362818706805,Rank-biserial r,0.06,negligible,No,No
+R6c-2020,"2020: easy collaboration remotely, managers vs non-managers",Mann-Whitney U,1344,215494.5,0.12378029031220923,Rank-biserial r,-0.045,negligible,No,No
+R6a-2021,"2021: post-COVID preference, managers vs non-managers",Mann-Whitney U,1512,238681.0,6.899085265873031e-08,Rank-biserial r,-0.16,small,Yes,Yes
+R6b-2021,"2021: self-reported productivity, managers vs non-managers",Mann-Whitney U,1512,313906.5,0.00034968362819979713,Rank-biserial r,0.105,small,Yes,Yes
+R6c-2021,"2021: easy collaboration remotely, managers vs non-managers",Mann-Whitney U,1512,279740.5,0.5946609351802974,Rank-biserial r,-0.015,negligible,No,No
+C1,Self-reported productivity change: 2020 vs 2021,Mann-Whitney U,3019,1012614.0,8.093587730099792e-08,Rank-biserial r,-0.111,small,Yes,Yes
+C2,Employer would encourage more remote working (% likely): 2020 vs 2021,Chi-square (df = 1),3019,53.382,2.74568193646458e-13,Cramer's V,0.133,small,Yes,Yes
+C3,Employer would make changes to support remote working (% likely): 2020 vs 2021,Chi-square (df = 1),3019,27.439,1.6210615077274816e-07,Cramer's V,0.095,negligible,Yes,Yes
+C4,I would have more choice about whether I work remotely (% likely): 2020 vs 2021,Chi-square (df = 1),3019,56.923,4.531232031032954e-14,Cramer's V,0.137,small,Yes,Yes
+T-2020,"2020: commute/prep hours, workplace day vs remote day (paired)",Wilcoxon signed-rank,1500,50214.0,1.5926750074762138e-160,Matched-pairs rank-biserial,0.875,large,Yes,Yes
+T-2021,"2021: commute/prep hours, workplace day vs remote day (paired)",Wilcoxon signed-rank,1487,70589.5,7.789201572087099e-121,Matched-pairs rank-biserial,0.777,large,Yes,Yes
